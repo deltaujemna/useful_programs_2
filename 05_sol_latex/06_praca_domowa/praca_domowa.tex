@@ -1,0 +1,192 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\setlist[itemize]{label=-}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{hyperref}
+
+\definecolor{primary}{HTML}{1E3A8A}
+\definecolor{accent}{HTML}{B91C1C}
+\definecolor{muted}{HTML}{475569}
+
+\title{\textcolor{primary}{\textbf{Praca domowa}}\\
+\author{delta ujemna}
+\large Wyprowadzenie wzoru (11-6) z Tablicy 11-1 podręcznika „Fizyka” Resnicka i Hallidaya}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\vspace{-1.2cm}
+
+\section*{Treść zadania}
+\textbf{Zadanie 2. / Lista 12:} Wyprowadź wzór (11-6) z Tablicy 11-1 podręcznika \textit{„Fizyka”} Resnicka i Hallidaya:
+\[
+\omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0) = \omega_0^2 + 2\alpha\Delta\theta
+\]
+Powyższe zadanie pochodzi z listy 12. (Kinematyka ruchu obrotowego) z przedmiotu Mechanika (ćwiczenia rachunkowe) - prowadzący ćwiczenia: prof. A.S. (grupa 2.).
+
+\section*{Najważniejsze wzory i podstawy teoretyczne}
+
+\subsection*{1. Przypomnienie z ruchu postępowego ($a_x = \text{const}$)}
+Dla ruchu prostoliniowego wzdłuż osi $x$ ze stałym przyspieszeniem ($a_x = \text{const}$) oraz przy przyjęciu chwili początkowej $t_0 = 0$:
+\begin{itemize}
+    \item \textbf{Przyspieszenie liniowe:}
+    \[
+    a_x = \frac{\Delta v}{\Delta t} = \frac{v_x - v_{x0}}{t - t_0} = \frac{v_x - v_{x0}}{t}
+    \]
+    \item \textbf{Średnia prędkość liniowa} (z definicji oraz dla ruchu jednostajnie zmiennego):
+    \[
+    \bar{v}_x = \frac{\Delta x}{\Delta t} = \frac{x - x_0}{t - t_0} = \frac{x - x_0}{t} \qquad \text{oraz} \qquad \bar{v}_x = \frac{v_x + v_{x0}}{2}
+    \]
+    \item \textbf{Wzór skróconego mnożenia:}
+    \[
+    (a + b)(a - b) = a^2 - b^2
+    \]
+\end{itemize}
+
+\subsection*{2. Wielkości opisujące ruch obrotowy ($\alpha = \text{const}$)}
+Rozważamy punkt $P$ poruszający się po okręgu w kierunku przeciwnym do ruchu wskazówek zegara (dodatni kierunek obrotu). Położenie kątowe mierzymy względem dodatniej półosi $x$:
+\begin{itemize}
+    \item $\theta$ — położenie kątowe (w chwili $t_1$ mamy $\theta_1$, a w chwili $t_2$ mamy $\theta_2$).
+    \item $\Delta\theta = \theta_2 - \theta_1$ (lub $\theta - \theta_0$) — przemieszczenie kątowe.
+    \item \textbf{Średnia prędkość kątowa:}
+    \[
+    \bar{\omega} = \frac{\theta_2 - \theta_1}{t_2 - t_1} = \frac{\Delta\theta}{\Delta t}
+    \]
+    \item \textbf{Średnie przyspieszenie kątowe:} Jeżeli prędkość kątowa ciała nie jest stała ($\omega \neq \text{const}$), ciało doznaje przyspieszenia kątowego $\alpha$:
+    \[
+    \bar{\alpha} = \frac{\omega_2 - \omega_1}{t_2 - t_1} = \frac{\Delta\omega}{\Delta t}
+    \]
+\end{itemize}
+
+\subsection*{3. Analogia między ruchem postępowym a ruchem obrotowym}
+W przypadku wyznaczania wzorów na ruch obrotowy ze stałym przyspieszeniem kątowym ($\alpha = \text{const}$) postępujemy dokładnie analogicznie jak dla ruchu postępowego ze stałym przyspieszeniem liniowym ($a_x = \text{const}$):
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Wielkość fizyczna} & \textbf{Ruch postępowy} & \textbf{Ruch obrotowy} \\
+\midrule
+Położenie & $x$ & $\theta$ \\
+Przemieszczenie & $\Delta x = x - x_0$ & $\Delta\theta = \theta - \theta_0$ \\
+Prędkość początkowa / końcowa & $v_{x0}, \; v_x$ & $\omega_0, \; \omega$ \\
+Przyspieszenie (stałe) & $a_x = \text{const}$ & $\alpha = \text{const}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Kroki rozwiązania}
+
+\subsection*{Część I: Wyprowadzenie wzoru pomocniczego w ruchu postępowym}
+
+\textbf{Krok 1. Wyznaczenie zależności prędkości od czasu $v_x(t)$:}
+Z definicji stałego przyspieszenia $a_x$ (dla $t_0 = 0$):
+\[
+a_x = \frac{v_x - v_{x0}}{t} \quad \Big| \cdot t
+\]
+\[
+a_x t = v_x - v_{x0} \quad \Big| + v_{x0}
+\]
+\begin{equation}
+\boxed{v_x = v_{x0} + a_x t}
+\end{equation}
+
+\textbf{Krok 2. Wyznaczenie zależności położenia od czasu $x(t)$:}
+Korzystając z definicji średniej prędkości $\bar{v}_x$ (dla $t_0 = 0$):
+\[
+\bar{v}_x = \frac{x - x_0}{t} \quad \Big| \cdot t
+\]
+\[
+\bar{v}_x t = x - x_0 \quad \Big| + x_0
+\]
+\[
+x = x_0 + \bar{v}_x t
+\]
+Podstawiając zależność na średnią prędkość $\bar{v}_x = \frac{1}{2}(v_x + v_{x0})$, otrzymujemy równanie (2c):
+\begin{equation}
+\boxed{x = x_0 + \frac{1}{2}(v_x + v_{x0})t}
+\end{equation}
+
+\textbf{Krok 3. Rugowanie czasu $t$ z równań (1) i (2):}
+Z równania (*) $a_x t = v_x - v_{x0}$ wyznaczamy czas $t$:
+\[
+a_x t = v_x - v_{x0} \quad \Big| : a_x \implies \boxed{t = \frac{v_x - v_{x0}}{a_x}}
+\]
+Otrzymaną wartość $t$ podstawiamy do równania (2) — oznaczonego jako (**):
+\[
+x = x_0 + \frac{1}{2}(v_x + v_{x0}) \cdot \left(\frac{v_x - v_{x0}}{a_x}\right) \quad \Big| - x_0
+\]
+\[
+x - x_0 = \frac{1}{2}(v_x + v_{x0}) \cdot \left(\frac{v_x - v_{x0}}{a_x}\right) \quad \Big| \cdot 2a_x
+\]
+\[
+2a_x(x - x_0) = (v_x + v_{x0})(v_x - v_{x0})
+\]
+Stosując wzór skróconego mnożenia $(a + b)(a - b) = a^2 - b^2$ do prawej strony równania, otrzymujemy:
+\[
+2a_x(x - x_0) = v_x^2 - v_{x0}^2 \quad \Big| + v_{x0}^2
+\]
+Ostateczna postać równania w ruchu postępowym:
+\begin{equation}
+\boxed{v_x^2 = v_{x0}^2 + 2a_x(x - x_0)}
+\end{equation}
+
+\subsection*{Część II: Analogiczne wyprowadzenie wzoru (11-6) w ruchu obrotowym}
+
+Postępując identycznie dla ruchu obrotowego ze stałym przyspieszeniem kątowym $\alpha$ (przy $t_0 = 0$):
+
+\textbf{Krok 1. Wyznaczenie czasu $t$ z definicji przyspieszenia kątowego (*):}
+\[
+\alpha = \frac{\Delta\omega}{\Delta t} = \frac{\omega - \omega_0}{t - t_0} = \frac{\omega - \omega_0}{t} \quad \Big| \cdot t
+\]
+\[
+\alpha t = \omega - \omega_0 \quad \Big| : \alpha
+\]
+\begin{equation}
+\boxed{t = \frac{\omega - \omega_0}{\alpha}}
+\end{equation}
+
+\textbf{Krok 2. Wyznaczenie przemieszczenia kątowego z definicji średniej prędkości kątowej (**):}
+\[
+\bar{\omega} = \frac{\Delta\theta}{\Delta t} = \frac{\theta - \theta_0}{t} = \frac{\omega + \omega_0}{2}
+\]
+Z pierwszej równości wyznaczamy przemieszczenie kątowe:
+\[
+\bar{\omega} t = \theta - \theta_0 \implies \theta = \theta_0 + \bar{\omega} t
+\]
+Po podstawieniu $\bar{\omega} = \frac{1}{2}(\omega + \omega_0)$ otrzymujemy równanie:
+\begin{equation}
+\boxed{\theta = \theta_0 + \frac{1}{2}(\omega + \omega_0)t}
+\end{equation}
+
+\textbf{Krok 3. Podstawienie czasu $t$ z równania (4) do równania (5) i przekształcenie algebraiczne (***):}
+Podstawiamy $t = \frac{\omega - \omega_0}{\alpha}$ do zależności na położenie kątowe $\theta$:
+\[
+\theta = \theta_0 + \frac{1}{2}(\omega + \omega_0) \cdot \left(\frac{\omega - \omega_0}{\alpha}\right) \quad \Big| - \theta_0
+\]
+Zapisując $\theta - \theta_0 = \Delta\theta$, otrzymujemy:
+\[
+\Delta\theta = \frac{1}{2}(\omega + \omega_0) \cdot \left(\frac{\omega - \omega_0}{\alpha}\right) \quad \Big| \cdot 2\alpha
+\]
+\[
+2\alpha\Delta\theta = (\omega + \omega_0)(\omega - \omega_0)
+\]
+Wykorzystując wzór skróconego mnożenia $(a + b)(a - b) = a^2 - b^2$:
+\[
+2\alpha\Delta\theta = \omega^2 - \omega_0^2 \quad \Big| + \omega_0^2
+\]
+
+\textbf{Ostateczna postać wzoru (11-6):}
+\[
+\boxed{\omega^2 = \omega_0^2 + 2\alpha\Delta\theta} \qquad \text{czyli} \qquad \boxed{\omega^2 = \omega_0^2 + 2\alpha(\theta - \theta_0)}
+\]
+
+\end{document}
