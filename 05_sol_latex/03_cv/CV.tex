@@ -1,0 +1,250 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[OT4]{fontenc}
+\usepackage[polish]{babel}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage{hyperref}
+\usepackage{listings}
+\lstset{
+  literate=%
+  {ą}{{\k a}}1
+  {Ą}{{\k A}}1
+  {ż}{{\. z}}1
+  {Ż}{{\. Z}}1
+  {ź}{{\' z}}1
+  {Ź}{{\' Z}}1
+  {ć}{{\' c}}1
+  {Ć}{{\' C}}1
+  {ę}{{\k e}}1
+  {Ę}{{\k E}}1
+  {ó}{{\' o}}1
+  {Ó}{{\' O}}1
+  {ń}{{\' n}}1
+  {Ń}{{\' N}}1
+  {ś}{{\' s}}1
+  {Ś}{{\' S}}1
+  {ł}{{\l}}1
+  {Ł}{{\L}}1
+}
+
+% Paleta kolorów wzorowana na szablonie
+\definecolor{topheader}{HTML}{3D3D3D}
+\definecolor{sidebarbg}{HTML}{F2F2F2}
+\definecolor{accentblue}{HTML}{31B0D5}
+\definecolor{darktext}{HTML}{222222}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+% --- NAGŁÓWEK GŁÓWNY ---
+\begin{minipage}[c]{\textwidth}
+    \colorbox{topheader}{
+        \begin{minipage}[c][2.2cm][c]{\linewidth}
+            \centering
+            \color{white}
+            {\Huge \textbf{Doktor}} \\[0.2cm]
+            {\Large Władca Czasu \& Obrońca Ziemi}
+        \end{minipage}
+    }
+\end{minipage}
+
+\vspace{0.3cm}
+
+% --- STRUKTURA DWUKOLUMNOWA ---
+\begin{minipage}[t]{0.30\textwidth}
+    % --- LEWA KOLUMNA (SIDEBAR) ---
+    \vspace{0pt}
+    
+    % Zdjęcie / Awatar
+    \centering
+    \colorbox{sidebarbg}{
+        \begin{minipage}{0.9\linewidth}
+            \centering
+            \vspace{0.3cm}
+            \includegraphics[width=4.5cm]{doktor.png} \\[0.5cm]
+            \vspace{0.3cm}
+        \end{minipage}
+    }
+    
+    \vspace{0.4cm}
+    
+    % O mnie
+    \colorbox{accentblue}{\color{white}\textbf{\strut O mnie}}
+    \vspace{0.1cm}
+    
+    {\small Wędrowiec w czasie i przestrzeni. Poszukiwacz przygód, obrońca uciskanych, miłośnik ludzkości i herbaty. Posiadam ponad 900-letnie doświadczenie w rozwiązywaniu kryzysów galaktycznych.}
+    
+    \vspace{0.4cm}
+    
+    % Dane osobowe
+    \colorbox{accentblue}{\color{white}\textbf{\strut Dane osobowe}}
+    \vspace{0.1cm}
+    
+    {\small
+    \textbf{Imię:} Doktor \\
+    \textbf{Rasa:} Władca Czasu \\
+    \textbf{Pochodzenie:} Gallifrey \\
+    \textbf{Wiek:} $\sim 900+$ lat
+    }
+    
+    \vspace{0.4cm}
+    
+    % Specjalizacje
+    \colorbox{accentblue}{\color{white}\textbf{\strut Specjalizacje}}
+    \vspace{0.1cm}
+    
+    {\small
+    $\bullet$ Pilotowanie TARDIS \\
+    $\bullet$ Dyplomacja kosmiczna \\
+    $\bullet$ Naprawa linii czasowych \\
+    $\bullet$ Obsługa śrubokręta sonicznego
+    }
+    
+    \vspace{0.4cm}
+    
+    % Zainteresowania
+    \colorbox{accentblue}{\color{white}\textbf{\strut Zainteresowania}}
+    \vspace{0.1cm}
+    
+    {\small
+    Ratowanie Ziemi / Zwiedzanie renesansu / Yo-yo / Banany
+    }
+    
+    \vspace{0.6cm}
+    
+    % Kontakt
+    {\small
+    \textbf{@} doktor@tardis.blue.pl \\
+    \textbf{T} @the\_doktor \\
+    \textbf{M} Budka telefoniczna (UNIT)
+    }
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.66\textwidth}
+    % --- PRAWA KOLUMNA (GŁÓWNA TREŚĆ) ---
+    \vspace{0pt}
+    
+    % KRÓTKIE PODSUMOWANIE
+    \subsubsection*{PODSUMOWANIE ZAWODOWE}
+    \hrule
+    \vspace{0.2cm}
+    
+    \textbf{2005--Obecnie \quad Główny Obrońca Ziemi} \\
+    \textit{UNIT / Nieoficjalny konsultant $\cdot$ Cały Wszechświat} \\
+    {\small Skuteczne powstrzymywanie inwazji Daleków, Cybermanów oraz Płaczących Aniołów. Utrzymywanie integralności czasoprzestrzennej.}
+    
+    \vspace{0.3cm}
+    
+    \textbf{1963--2005 \quad Niezależny Podróżnik w Czasie} \\
+    \textit{TARDIS Inc. $\cdot$ Wszystkie Ery} \\
+    {\small Eksploracja przestrzeni kosmicznej, rozwiązywanie konfliktów międzygalaktycznych, mentoring towarzyszy podróży.}
+
+    \vspace{0.4cm}
+
+    % WYKSZTAŁCENIE I UMIEJĘTNOŚCI
+    \begin{minipage}[t]{0.48\textwidth}
+        \subsubsection*{WYKSZTAŁCENIE}
+        \hrule
+        \vspace{0.2cm}
+        {\small
+        \textbf{Certyfikat Pilota TARDIS} \\
+        \textit{Akademia Gallifrey} \\[0.1cm]
+        \textbf{Magisterium z Fizyki Czasu} \\
+        \textit{Akademia Władców Czasu} \\[0.1cm]
+        \textbf{Licencjat z Ksenobiologii} \\
+        \textit{Uniwersytet Gallifrey}
+        }
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \subsubsection*{UMIEJĘTNOŚCI TECHNICAL}
+        \hrule
+        \vspace{0.2cm}
+        {\small
+        \textbf{Śrubokręt Soniczny} \hfill $\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare$ \\
+        \textbf{Inżynieria TARDIS} \hfill $\blacksquare\blacksquare\blacksquare\blacksquare\square$ \\
+        \textbf{Ksenolwistyka} \hfill $\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare$ \\
+        \textbf{Obsługa Komputera} \hfill $\blacksquare\blacksquare\blacksquare\square\square$ \\
+        \textbf{Papier Psychiczny} \hfill $\blacksquare\blacksquare\blacksquare\blacksquare\blacksquare$
+        }
+    \end{minipage}
+
+    \vspace{0.4cm}
+
+    % DOŚWIADCZENIE / OSIĄGNIĘCIA
+    \subsubsection*{KLUCZOWE OSIĄGNIĘCIA}
+    \hrule
+    \vspace{0.2cm}
+    
+    \textbf{2013 \quad Ocalenie Gallifrey} \\
+    \textit{Wojna Czasu $\cdot$ Moment} \\
+    {\small Zamknięcie planety w kieszonkowym wymiarze i zakończenie Ostatniej Wielkiej Wojny Czasu bez zniszczenia cywilizacji.}
+    
+    \vspace{0.2cm}
+    
+    \textbf{1969 \quad Neutralizacja Płaczących Aniołów} \\
+    \textit{Podróż bez TARDIS $\cdot$ Ziemia} \\
+    {\small Podstępne doprowadzenie do zapętlenia wzrokowego Aniołów i odzyskanie statku czasowego.}
+
+    \vspace{0.4cm}
+
+    % CERTYFIKATY & PUBLIKACJE
+    \begin{minipage}[t]{0.48\textwidth}
+        \subsubsection*{CERTYFIKATY}
+        \hrule
+        \vspace{0.2cm}
+        {\small
+        $\bullet$ Honorowy Doktorat Ziemi \\
+        $\bullet$ Licencja na Podróże w Czasie \\
+        $\bullet$ Order Gallifrey I Klasy
+        }
+        
+        \vspace{0.3cm}
+        \subsubsection*{JĘZYKI}
+        \hrule
+        \vspace{0.2cm}
+        {\small
+        \textbf{Wszystkie języki} \hfill C2 (Matryca TARDIS) \\
+        \textbf{Galaktyczny Standard} \hfill C2 \\
+        \textbf{Starogallifreyan} \hfill C2
+        }
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \subsubsection*{PUBLIKACJE}
+        \hrule
+        \vspace{0.2cm}
+        {\small
+        \textbf{1975} \textit{"Jak rozpoznać i unikać Daleków"}, Wydawnictwo Gallifrey. \\[0.1cm]
+        \textbf{2010} \textit{"Teoria Wibbly-Wobbly Timey-Wimey"}, Journal of Time Travel.
+        }
+        
+        \vspace{0.3cm}
+        \subsubsection*{WYSTĄPIENIA}
+        \hrule
+        \vspace{0.2cm}
+        {\small
+        \textbf{Panopticon 2013}: \textit{"Zarządzanie regeneracją i nową twarzą"}, Gallifrey.
+        }
+    \end{minipage}
+
+\end{minipage}
+
+\vfill
+
+% --- STOPKA ---
+\centering
+\hrule
+\vspace{0.1cm}
+{\tiny Doktor $\cdot$ TARDIS Type 40 $\cdot$ Telefon: 00-44-TARDIS-DOKTOR $\cdot$ doktor@tardis.blue.pl}
+
+\end{document}
