@@ -476,14 +476,25 @@ discussed elsewhere.
     x(t) = \frac{f(t)}{a(t)}, \quad y(t) = \frac{g(t)}{a(t)}, \quad z(t) = \frac{\dot{a}(t)}{a^2(t)}.
 \end{equation}
 
-\textcolor{red}{Rewriting the equations of motion in terms of conformal time $d\eta = a(t)dt$, the Yang-Mills connection components $f(\eta)$ and $g(\eta)$ satisfy a coupled set of anharmonic oscillator equations with time-dependent damping and driving frequencies governed by the expansion scale factor $a(\eta)$.}
+\textcolor{red}{We now rewrite the equations of motion in terms of conformal time $\eta$, defined by $d\eta = dt/a(t)$. Then $\frac{d}{dt}=\frac{1}{a}\frac{d}{d\eta}$, so that, denoting $d/d\eta$ by a prime, $a\dot f = f'$ and $(a\dot f)\dot{} = f''/a$ (and similarly for $g$). Multiplying Eqs.\ (\ref{29}) and (\ref{30}) by $a$, we obtain}
+\begin{align}
+&\frac1{\varrho_1}\left[-g''+4gf^2-2g^3\right]\nonumber\\
+&\qquad-\frac1{\varrho_2}\left[2f''+12fg^2\right]=0\,,\label{29eta}\\
+&\frac1{\varrho_1}\left[f''+4g^2f\right]-\frac1{\varrho_2}\left[2g''+4g^3\right]=0\,.\label{30eta}
+\end{align}
+\textcolor{red}{The scale factor drops out completely: in conformal time the connection components $f(\eta)$ and $g(\eta)$ satisfy a coupled set of autonomous anharmonic oscillator equations, with no damping or driving by the expansion. This reflects the conformal invariance of the four-dimensional Yang-Mills action. The expansion enters only through the Friedmann constraint (\ref{25}).}
 
 \subsection{\textcolor{red}{Analytical Scaling Solutions}}
-\textcolor{red}{Let us test a generalized power-law ansatz for the scale factor and gauge fields: $a(\eta) = a_0 \eta^n$, $f(\eta) = f_0 \eta^k$, and $g(\eta) = g_0 \eta^m$. Substituting into (\ref{29}) and (\ref{30}) yields algebraic relations among the exponents. For radiation dominance ($n = 1$), the balance of potential and kinetic terms requires $k = -1$ and $m = -1$. Under this condition, the algebraic subsystems reduce to:}
+\textcolor{red}{Let us test a generalized power-law ansatz for the scale factor and gauge fields: $a(\eta) = a_0 \eta^n$, $f(\eta) = f_0 \eta^k$, and $g(\eta) = g_0 \eta^m$. Since $a$ does not appear in (\ref{29eta}) and (\ref{30eta}), the exponent $n$ drops out of the field equations and is restricted only by the Friedmann constraint. The second derivatives scale as $\eta^{k-2}$ and $\eta^{m-2}$, and the cubic terms as $\eta^{2k+m}$, $\eta^{k+2m}$ and $\eta^{3m}$. The kinetic and potential terms balance in both equations for $k=m$ and $k-2=3k$, i.e.\ $k = m = -1$. Substituting $f=f_0/\eta$ and $g=g_0/\eta$, so that $f''=2f_0\,\eta^{-3}$ and $g''=2g_0\,\eta^{-3}$, every term scales as $\eta^{-3}$, and Eqs.\ (\ref{29eta}) and (\ref{30eta}) reduce to two algebraic conditions:}
+\begin{align}
+&\frac1{\varrho_1}\,g_0\left(2f_0^2-g_0^2-1\right)-\frac2{\varrho_2}\,f_0\left(1+3g_0^2\right)=0\,,\label{sc1}\\
+&\frac1{\varrho_1}\,f_0\left(1+2g_0^2\right)-\frac2{\varrho_2}\,g_0\left(1+g_0^2\right)=0\,.\label{sc2}
+\end{align}
+\textcolor{red}{If $g_0=0$, Eq.\ (\ref{sc2}) gives $f_0=0$, so a nontrivial solution requires $g_0\neq0$. Denoting $r\equiv\varrho_1/\varrho_2$, Eq.\ (\ref{sc2}) then fixes $f_0=2r\,g_0(1+g_0^2)/(1+2g_0^2)$, and substituting this into (\ref{sc1}) yields}
 \begin{equation}
-    \left( \frac{1}{\varrho_1} + \frac{1}{4\varrho_2} \right) g_0 (4f_0^2 - g_0^2) = 0,
+    4r^2\left(4g_0^4+3g_0^2+1\right)+\left(2g_0^2+1\right)^2=0\,.\label{sc3}
 \end{equation}
-\textcolor{red}{which confirms that non-trivial static or scaling fixed points exist on the phase space boundary when the coupling constants satisfy specific ratio constraints, avoiding the algebraic inconsistency encountered in the constant-field limit.}
+\textcolor{red}{For real coupling constants the left-hand side is strictly positive, so there are no real nontrivial scaling solutions. A solution would require $r^2=-(2g_0^2+1)^2/[4(4g_0^4+3g_0^2+1)]<0$, which approaches the value $r^2=-1/4$ obtained above for constant fields both for $g_0\to0$ and for $g_0\to\infty$. The power-law ansatz therefore does not avoid the algebraic inconsistency of the constant-field limit; it reproduces the same obstruction.}
 
 \subsection{\textcolor{red}{Numerical Integration Results}}
 \textcolor{red}{To study the generic behavior of the system beyond analytical approximations, we perform a numerical simulation of Eqs.\ (\ref{25}), (\ref{29}), and (\ref{30}) using a 4th-order Runge-Kutta scheme with randomized initial conditions for $f(0)$, $g(0)$, $\dot{f}(0)$, and $\dot{g}(0)$.}
