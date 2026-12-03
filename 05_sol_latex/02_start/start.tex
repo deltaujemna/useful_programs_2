@@ -1,0 +1,163 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{lmodern}
+\usepackage[normalem]{ulem}
+\usepackage{parskip}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{booktabs}
+\lstset{
+  literate={ą}{{\k a}}1
+  		     {Ą}{{\k A}}1
+           {ż}{{\. z}}1
+           {Ż}{{\. Z}}1
+           {ź}{{\' z}}1
+           {Ź}{{\' Z}}1
+           {ć}{{\' c}}1
+           {Ć}{{\' C}}1
+           {ę}{{\k e}}1
+           {Ę}{{\k E}}1
+           {ó}{{\' o}}1
+           {Ó}{{\' O}}1
+           {ń}{{\' n}}1
+           {Ń}{{\' N}}1
+           {ś}{{\' s}}1
+           {Ś}{{\' S}}1
+           {ł}{{\l}}1
+           {Ł}{{\L}}1
+}
+\title{Przekonwertowany tekst Markdowna na język LateXa}
+\author{delta ujemna}
+\date{\today}
+\begin{document}
+\maketitle
+
+\section{Mój pierwszy projekt w Markdownie}
+
+\subsection{O projekcie}
+
+Ten projekt został przygotowany w celu przećwiczenia podstaw składni w Markdownie. README zawiera przykłady różnych sposobów formatowania tekstu. 
+
+\subsection{Markdown i Python}
+
+Markdown pozwala w prosty sposób tworzyć czytelną dokumentację projektu.
+W tym przykładzie wykorzystuję również język Python i kilka podstawowych konstrukcji tego języka.
+
+\subsubsection{Formatowanie tekstu - przykłady}
+
+To jest przykładowy \textbf{tekst pogrubiony}.
+
+To jest przykładowy \textit{tekst pochylony}.
+
+To jest przykładowy \sout{tekst przekreślony}.
+
+\subsection{Lista punktowana}
+
+\begin{itemize}
+  \item Python
+  \item Markdown
+  \item Google Colab
+  \item GitHub
+\end{itemize}
+
+\subsection{Lista numerowana}
+
+\begin{enumerate}
+  \item Utwórz plik \texttt{README.md}.
+  \item Dodaj nagłówki.
+  \item Dodaj tekst i listy.
+  \item Dodaj kod oraz wzory matematyczne.
+  \item Zapisz plik.
+\end{enumerate}
+
+\subsection{Checklista}
+
+\begin{itemize}
+  \item[\checkmark] Utworzenie pliku README
+  \item[\checkmark] Dodanie nagłówków
+  \item[\checkmark] Dodanie list
+  \item[$\times$] Dodanie wykresu
+  \item[$\times$] Zakończenie projektu
+\end{itemize}
+
+\subsection{Tabela}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lll}
+\toprule
+Technologia & Zastosowanie & Poziom \\
+\midrule
+Markdown & Dokumentacja & Podstawowy \\
+Python & Programowanie & Podstawowy \\
+Google Colab & Notebook & Podstawowy \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Google Colab - link}
+
+\href{http://colab.research.google.com}{Google Colab} 
+
+\subsection{Przykładowy kod Pythona}
+
+
+\begin{lstlisting}[language=python]
+python
+name = "Markdown"
+
+for i in range(3):
+    print(f"Uczę się {name}!")
+
+\end{lstlisting}
+
+
+\subsection{Wzory matematyczne - basicowo}
+
+Przykładowe wzory zapisane bezpośrednio w tekście: 
+
+Pole kwadratu to $P = a^2$. 
+
+Twierdzenie Pitagorasa ma postać $a^2 + b^2 = c^2$. 
+
+Przykładowa funkcja liniowa to $f(x) = ax + b$. 
+
+\subsection{Wzory matematyczne w osobnych blokach}
+
+Wzór na deltę:
+
+$$
+\Delta = b^2 - 4ac
+$$
+
+Wzór na pole koła: 
+
+$$ 
+P = \pi r^2 
+$$
+
+Wzór na średnią arytmetyczną:
+
+$$
+\bar{x} = \frac{x_1 + x_2 + \ldots + x_n}{n}
+$$
+
+\subsection{Wykres}
+
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.8\textwidth]{wykres.png}
+  \caption{Wykres}
+\end{figure}
+
+\end{document}
