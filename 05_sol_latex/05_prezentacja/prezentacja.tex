@@ -1,0 +1,157 @@
+\documentclass{beamer}
+\usetheme{Warsaw}
+\usecolortheme{default}
+\usepackage{graphicx}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{listings}
+\lstset{
+  literate={ą}{{\k a}}1
+  		     {Ą}{{\k A}}1
+           {ż}{{\. z}}1
+           {Ż}{{\. Z}}1
+           {ź}{{\' z}}1
+           {Ź}{{\' Z}}1
+           {ć}{{\' c}}1
+           {Ć}{{\' C}}1
+           {ę}{{\k e}}1
+           {Ę}{{\k E}}1
+           {ó}{{\' o}}1
+           {Ó}{{\' O}}1
+           {ń}{{\' n}}1
+           {Ń}{{\' N}}1
+           {ś}{{\' s}}1
+           {Ś}{{\' S}}1
+           {ł}{{\l}}1
+           {Ł}{{\L}}1
+}
+%Information to be included in the title page:
+\title{Nieliniowy efekt dielektryczny (NDE)}
+\author{delta ujemna}
+\institute{Uniwerystet Wrocławski}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+
+\end{frame}
+
+\begin{frame}
+\frametitle{Spis treści}
+\tableofcontents
+\end{frame}
+
+\section{Nieliniowy efekt dielektryczny - podstawy teoretyczne}
+
+\begin{frame}
+\frametitle{Czym jest nieliniowy efekt dielektryczny?}
+
+\begin{block}{Pojęcie nieliniowego efektu dielektrycznego}
+Nieliniowy efekt dielektryczny (NDE) definiuje się jako \alert{różnicę przenikalności dielektrycznej ($\Delta\varepsilon_{\mathrm{NDE}}$) mierzonej w silnym i słabym polu elektrycznym.}
+\[
+\Delta\varepsilon_{\mathrm{NDE}} = \varepsilon_E - \varepsilon_0
+\]
+\end{block}
+\end{frame}
+
+\section{Teoria Debye'a-Langevina w NDE}
+
+\begin{frame}
+\frametitle{Teoria Debye'a-Langevina a NDE...}
+
+\begin{block}{Teoria Debye'a-Langevina}
+Pokazuje ona, że zależność między polaryzacją elektryczną a natężeniem pola elektrycznego ma charakter liniowy jedynie dla małych wartości pola, a dla silnych pól elektrycznych dąży do wartości stałej odpowiadającej całkowitemu uporządkowaniu dipoli zgodnie z kierunkiem przyłożonego pola elektrycznego.
+\end{block}
+ \begin{alertblock}{Uwaga: Nieliniowość w przenikalności elektrycznej}
+        W przypadku badań nieliniowych stosuje się uogólnioną definicję przenikalności elektrycznej:
+        $${\varepsilon }^{\prime }-\ 1=\frac{1}{{\varepsilon }_{0}}\left(\frac{\partial P}{\partial E}\right)$$
+    \end{alertblock}
+\end{frame}
+
+\begin{frame}
+    \frametitle{Teoria Debye'a-Langevina a NDE...}
+    \begin{columns}
+        \begin{column}{0.55\textwidth}
+            \begin{figure}
+                \centering
+                \includegraphics[width=\textwidth]{prezentacja/nde_wykres.pdf}
+                \caption{Schemat zależności między polaryzacją a przyłożeniem pola elektrycznego w odniesieniu do teorii Debye'a-Langevina}
+                \label{fig:obraz}
+            \end{figure}
+        \end{column}
+        \begin{column}{0.45\textwidth}
+            Według teorii D-L wartość inkrementu NDE dla cieczy dipolowych jest ujemna i wprost proporcjonalna do kwadratu pola elektrycznego. W celu potwierdzenia tego wniosku Herweg i Poetzsch przeprowadzili w latach 20. XX w. badania dla eteru dietylowego, wykazując zgodność otrzymanych wyników z założeniami tej teorii.
+        \end{column}
+    \end{columns}
+\end{frame}
+
+\section{Anomalny efekt NDE}
+
+\begin{frame}
+\frametitle{Czym się różni anomalne NDE od klasycznego?}
+
+\begin{block}{Anomalny efekt NDE}
+Dodatni efekt NDE jest nazywany \alert{„anomalnym” efektem NDE.}
+\end{block}
+ \begin{exampleblock}{Kontekst historyczny}
+       W latach 30' XX w. Arkadiusz i Bruno Piekara w trakcie badań NDE nad nitrobenzenem zauważyli niezgodność otrzymanych wyników z założeniami teorii Debye'a. Wartość inkrementu NDE dla czystego nitrobenzenu była dodatnia.
+    \end{exampleblock}
+   \begin{center}
+        \includegraphics[width=0.65\textwidth]{prezentacja/nitrobenzen_NDE.png}
+    \end{center}
+    
+\end{frame}
+
+\begin{frame}
+Anomalny efekt NDE przejawia się również:
+\begin{enumerate}
+                \item we fluktuacjach stężeniowych/krytycznych, m.in. w roztworach nitrobenzenu w heksanie i benzenie (A. Piekara).
+                \item w labilnościach cząsteczek, np. 1,2-dichloroetan (formy gauche/trans)
+                \begin{center}
+    \includegraphics[width=0.4\textwidth]{prezentacja/gauche_trans.png}
+\end{center}
+                \item w alkoholach, które za pomocą wiązań wodorowych tworzą w swojej strukturze, tzw. asocjaty (liniowe bądź cykliczne).
+                \begin{center}
+    \includegraphics[width=0.4\textwidth]{prezentacja/asocjaty.png}
+\end{center}
+            \end{enumerate}
+\end{frame}
+
+\begin{frame}
+\begin{enumerate}
+                \item Ad.1. Rozpuszczanie nitrobenzenu w benzenie spowodowało zanikanie anomalnego efektu. W odróżnieniu od roztworu nitrobenzenu w benzenie, A. Piekara zaobserwował również w roztworach nitrobenzenu z heksanem bardzo silny anomalny efekt NDE o stężeniu odpowiadającym krytycznemu punktowi mieszalności (przemiana II rodzaju).
+                \item Ad.2. Po przyłożeniu zewnętrznego pola elektrycznego, konformacja gauche jest uprzywilejowana z racji posiadania niezerowego momentu dipolowego, co wpływa to na wzrost przenikalności dielektrycznej, a w konsekwencji pojawia się anomalny efekt NDE.
+                \item Ad.3. Równowaga pomiędzy asocjatami zmienia się po przyłożeniu pola elektrycznego na korzyść asocjatów otwartych, ponieważ silne pole elektryczne przesuwa równowagę w kierunków form mających duży moment dipolowy.
+            \end{enumerate}
+\end{frame}
+
+\section{Podsumowanie}
+
+\begin{frame}
+   \frametitle{Podsumowanie}
+    Najważniejsze wnioski z prezentacji:
+    \begin{enumerate}
+        \item Badania nieliniowego efektu dielektrycznego stosowane są głownie do prostych cieczy lub ich mieszanin.
+        \item Badania NDE stanowią cenne źródło informacji na temat oddziaływań wewnątrz- i międzycząsteczkowych, równowag konformacyjnych, asocjacyjnych oraz zjawisk krytycznych.
+        \item Metoda badania nieliniowego efektu dielektrycznego (NDE) jest w dzisiejszych czasach stosunkowo rzadko stosowana i nie jest tak dobrze znana jak pozostałe metody badawcze, np. rentgenografia strukturalna (XRD),czy nawet pomiary spektroskopowe (IR, UV-Vis, NMR itd.). 
+    \end{enumerate}
+\end{frame}
+
+\begin{frame}
+   \frametitle{Bibliografia}
+    \begin{enumerate}
+        \item A. Chełkowski, Fizyka dielektryków, \textit{Wydawnictwo Naukowe PWN}, Warszawa 1979.
+        \item P. Debye, Some results of a kinetic theory of insulators. \textit{Phys. Z.}, 13, 1912.
+        \item J. Herweg, W. Pötzsch. Die elektrischen dipole in flüsigen dielektricis.
+\textit{Z. Phys.}, 8(1):1–12, 1922.
+        \item A. Piekara, B. Piekara. Saturation électrique dans les liquides purs et
+leurs mélanges. \textit{Compt. Rend. Acad. Sci.(Paris)}, 203:852, 1936.
+        \item A. Chełkowski, \textit{Prace Komisji Mat.-Przyr. PTPN}, 11(1), 1962, 3
+        \item J. Małecki, \textit{Acta Physica Polonica} (1962), 21, 13
+    \end{enumerate}
+\end{frame}
+
+\end{document}
